@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Home",
+    "discussion": "Community Forum",
+    "projects": "Projects",
+    "team": "Team",
+    "research": "Research"
+  },
+  "sidebar": {
+    "title": "DeepDetect",
+    "subtitle": "Aber Agri-Tech",
+    "activeResearch": "Active Research",
+    "activeResearchDesc": "Advancing agricultural technology through AI innovation"
+  },
+  "dashboard": {
+    "title": "Revolutionizing Agriculture",
+    "subtitle": "Through AI Innovation",
+    "description": "Advanced computer vision and AI systems for early disease detection, sustainable farming practices, and global food security.",
+    "exploreBtn": "Explore Projects",
+    "researchBtn": "View Research",
+    "stats": {
+      "activeProjects": "Active Projects",
+      "teamMembers": "Team Members",
+      "totalBudget": "Total Budget",
+      "avgProgress": "Avg Progress"
+    },
+    "recentActivity": "Recent Activity"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Research and Innovation in Agricultural Technology",
+    "filterAll": "All",
+    "filterActive": "Active",
+    "filterPlanning": "Planning",
+    "filterCompleted": "Completed",
+    "filterPaused": "Paused",
+    "progress": "Progress",
+    "team": "Team",
+    "milestones": "Milestones",
+    "budget": "Budget",
+    "objectives": "Objectives",
+    "viewDetails": "View Details"
+  },
+  "team": {
+    "title": "Our Research Team",
+    "subtitle": "Meet the experts behind the innovation",
+    "specialization": "Specialization",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "research": {
+    "title": "Research & Innovation",
+    "subtitle": "Pioneering agricultural technology through rigorous research, field trials, and collaboration with academic and industry partners.",
+    "impactStats": {
+      "farms": "Partner Farms",
+      "farmsDesc": "Across Wales and UK",
+      "lossReduction": "Crop Loss Reduction",
+      "lossReductionDesc": "Average improvement",
+      "pesticideReduction": "Pesticide Reduction",
+      "pesticideReductionDesc": "More sustainable",
+      "funding": "Research Funding",
+      "fundingDesc": "Investment secured"
+    },
+    "areasTitle": "Research Areas",
+    "publicationsTitle": "Publications & Papers",
+    "methodologyTitle": "Our Research Methodology",
+    "methodology": {
+      "step1Title": "Data Collection",
+      "step1Desc": "Field visits, image capture, and environmental data gathering from partner farms",
+      "step2Title": "Model Development",
+      "step2Desc": "AI training, validation, and iterative improvement using latest techniques",
+      "step3Title": "Field Validation",
+      "step3Desc": "Real-world testing, farmer feedback, and impact measurement"
+    }
+  },
+  "footer": {
+    "about": "About",
+    "description": "Revolutionizing agriculture through AI-powered disease detection and sustainable farming solutions.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "researchFocus": "Research Focus",
+    "partners": "Our Partners",
+    "copyright": "DeepDetect Project - Aber Agri-Tech. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "accessibility": "Accessibility",
+    "location": "IBERS, Aberystwyth University, Ceredigion, SY23 3DA"
+  },
+  "common": {
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "backToTop": "Back to Top"
+  }
+}

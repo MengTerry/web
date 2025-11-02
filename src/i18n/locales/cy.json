@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Cartref",
+    "discussion": "Fforwm Cymunedol",
+    "projects": "Prosiectau",
+    "team": "Tîm",
+    "research": "Ymchwil"
+  },
+  "sidebar": {
+    "title": "DeepDetect",
+    "subtitle": "Aber Agri-Tech",
+    "activeResearch": "Ymchwil Weithredol",
+    "activeResearchDesc": "Datblygu technoleg amaethyddol trwy arloesi AI"
+  },
+  "dashboard": {
+    "title": "Chwyldro Amaethyddiaeth",
+    "subtitle": "Trwy Arloesi AI",
+    "description": "Systemau gweledigaeth cyfrifiadurol ac AI uwch ar gyfer canfod clefydau cynnar, arferion ffermio cynaliadwy, a diogelwch bwyd byd-eang.",
+    "exploreBtn": "Archwilio Prosiectau",
+    "researchBtn": "Gweld Ymchwil",
+    "stats": {
+      "activeProjects": "Prosiectau Gweithredol",
+      "teamMembers": "Aelodau'r Tîm",
+      "totalBudget": "Cyfanswm y Gyllideb",
+      "avgProgress": "Cyfartaledd Cynnydd"
+    },
+    "recentActivity": "Gweithgaredd Diweddar"
+  },
+  "projects": {
+    "title": "Prosiectau",
+    "subtitle": "Ymchwil ac Arloesi mewn Technoleg Amaethyddol",
+    "filterAll": "Pob Un",
+    "filterActive": "Gweithredol",
+    "filterPlanning": "Cynllunio",
+    "filterCompleted": "Wedi Cwblhau",
+    "filterPaused": "Wedi Oedi",
+    "progress": "Cynnydd",
+    "team": "Tîm",
+    "milestones": "Cerrig Milltir",
+    "budget": "Cyllideb",
+    "objectives": "Amcanion",
+    "viewDetails": "Gweld Manylion"
+  },
+  "team": {
+    "title": "Ein Tîm Ymchwil",
+    "subtitle": "Cwrdd â'r arbenigwyr y tu ôl i'r arloesedd",
+    "specialization": "Arbenigedd",
+    "skills": "Sgiliau",
+    "contact": "Cysylltu"
+  },
+  "research": {
+    "title": "Ymchwil ac Arloesi",
+    "subtitle": "Arloesi technoleg amaethyddol trwy ymchwil drylwyr, treialon maes, a chydweithrediad â phartneriaid academaidd a diwydiant.",
+    "impactStats": {
+      "farms": "Ffermydd Partner",
+      "farmsDesc": "Ar draws Cymru a'r DU",
+      "lossReduction": "Gostyngiad Colled Cnydau",
+      "lossReductionDesc": "Gwelliant cyfartalog",
+      "pesticideReduction": "Gostyngiad Plaladdwyr",
+      "pesticideReductionDesc": "Mwy cynaliadwy",
+      "funding": "Cyllid Ymchwil",
+      "fundingDesc": "Buddsoddiad wedi'i sicrhau"
+    },
+    "areasTitle": "Meysydd Ymchwil",
+    "publicationsTitle": "Cyhoeddiadau a Phapurau",
+    "methodologyTitle": "Ein Methodoleg Ymchwil",
+    "methodology": {
+      "step1Title": "Casglu Data",
+      "step1Desc": "Ymweliadau â'r maes, dal delwedd, a chasglu data amgylcheddol o ffermydd partner",
+      "step2Title": "Datblygu Model",
+      "step2Desc": "Hyfforddi AI, dilysu, a gwella iterus gan ddefnyddio technegau diweddaraf",
+      "step3Title": "Dilysu Maes",
+      "step3Desc": "Profi byd go iawn, adborth ffermwyr, a mesur effaith"
+    }
+  },
+  "footer": {
+    "about": "Amdanom",
+    "description": "Chwyldro amaethyddiaeth trwy ganfod clefydau wedi'i bweru gan AI a datrysiadau ffermio cynaliadwy.",
+    "quickLinks": "Dolenni Cyflym",
+    "contact": "Cysylltu",
+    "researchFocus": "Ffocws Ymchwil",
+    "partners": "Ein Partneriaid",
+    "copyright": "Prosiect DeepDetect - Aber Agri-Tech. Cedwir pob hawl.",
+    "privacy": "Polisi Preifatrwydd",
+    "terms": "Telerau Defnydd",
+    "accessibility": "Hygyrchedd",
+    "location": "IBERS, Prifysgol Aberystwyth, Ceredigion, SY23 3DA"
+  },
+  "common": {
+    "readMore": "Darllen Mwy",
+    "learnMore": "Dysgu Mwy",
+    "backToTop": "Nôl i'r Brig"
+  }
+}
